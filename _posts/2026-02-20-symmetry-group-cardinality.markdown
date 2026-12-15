@@ -5,7 +5,7 @@ layout: post
 long: true
 ---
 
-> We will show that if $X$ is infinite, then in terms of cardinality, there are as many bijections as there are functions from $X\to X$.
+We will show that if $X$ is infinite, then in terms of cardinality, there are as many bijections as there are functions from $X\to X$.
 
 ### Notation
 * $S_X$ denotes the set of permutations of $X$.

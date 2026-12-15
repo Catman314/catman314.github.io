@@ -15,7 +15,7 @@ If $n$ is odd, then there is no problem; every element is its own $n^{th}$ root.
 
 But now $i$ has no square root, so we should add a new element to handle this. Ultimately, we end up with a picture like this
 
-![adding more and more sqrts](/assets/2026-01-28-roots-of-unity.png)
+![adding more and more sqrts](/assets/images/2026-01-28-roots-of-unity.png)
 
 After applying this process infinitely, we get a group where square roots exist. It turns out that any $n^{th}$ root already exists as well.
 

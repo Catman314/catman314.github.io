@@ -5,7 +5,7 @@ layout: post
 long: true
 ---
 <div style="display: none; max-height: 0px;">$\newcommand{\lra}[1]{\left\langle #1 \right\rangle}$</div>
-> For what $n$ can there exist a group with exactly $n$ elements of order $n$?
+For what $n$ can there exist a group with exactly $n$ elements of order $n$?
 
 ## Intro
 In my abstract algebra class, we were given the following problem:

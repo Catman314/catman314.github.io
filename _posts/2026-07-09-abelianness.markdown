@@ -6,8 +6,8 @@ long: true
 ---
 
 <div style="display: none; max-height: 0px;">$\newcommand{\Cl}{\mathrm{Cl}}$</div>
-> The probability that two group elements commute is
-> $c/|G|$, where $c$ is the number of conjugacy classes. In this sense, groups with lots of conjugate elements are "less abelian".
+The probability that two group elements commute is
+$c/|G|$, where $c$ is the number of conjugacy classes. In this sense, groups with lots of conjugate elements are "less abelian".
 
 ## The Formula
 
